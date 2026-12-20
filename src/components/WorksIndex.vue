@@ -37,7 +37,7 @@
       >
         <!-- 左側標題與描述 -->
         <div class="text-group">
-          <span class="item-info">#{{ work.workId }}</span>
+          <span class="item-info">#{{ work.sort ?? work.workId }}</span>
           <h2 class="item-title" v-html="work.title"></h2>
           <p v-if="work.desc" class="item-desc" v-html="work.desc"></p>
         </div>
